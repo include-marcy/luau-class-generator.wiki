@@ -10,10 +10,13 @@
 Visual Studio Code is sometimes a confusing and perplexing piece of software, so I am writing this tutorial for you so that there is minimal confusion surrounding the tool luau-class-generator.
 </p>
 
-## The Steps
+# The Steps
+## Prerequisites
 1. Ensure you have installed [Visual Studio Code](https://code.visualstudio.com).
 2. Ensure you have installed and are familiar with [Rojo](https://rojo.space) and [Roblox Studio](https://create.roblox.com). Link a Rojo `project.json` to a Roblox Studio `.rbxl`.
 3. Install this extension using the [Visual Studio Code Marketplace](https://marketplace.visualstudio.com/items?itemName=MarcelineCroyle.luau-class-generator)
+
+## Project Configuration
 4. Inside your repository, create a file for the type outputs, with either the `.lua` or `.luau` file extension types.
 5. Right click the file, and select the option `LCG: Set Types File` (see fig. A)  to configure this file as the "Library Types" module.
 
@@ -47,7 +50,7 @@ Figure B.
     - Comment Detail Levels
 
 
-## Congratulations! You are now ready to use the luau-class-generator extension.
+## Using the luau-class-generator Visual Studio Code Extension
 7. Right click any `.luau` or `.lua` file and select the method `LCG: New Class` to create a new Luau class with fully initialized boiler plate.
 8. You may be prompted to rename the file to include the `Library Prefix` at the beginning of the name of your class. It is up to you whether you wish to include this.
 9. You will be prompted to include a general description of the class at its creation.
