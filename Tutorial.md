@@ -52,9 +52,13 @@ Figure B.
 
 ## Using the luau-class-generator Visual Studio Code Extension
 7. Right click any `.luau` or `.lua` file and select the method `LCG: New Class` to create a new Luau class with fully initialized boiler plate.
+
+NOTE: Right click any folder and select `LCG: New File + Class` to be prompted to enter a class name and description and the extension will also create a new file and class automatically for you.
+
 8. You may be prompted to rename the file to include the `Library Prefix` at the beginning of the name of your class. It is up to you whether you wish to include this.
 9. You will be prompted to include a general description of the class at its creation.
 10. Right click any file which has generated a class and select `LCG: New Method` to add a new method. You will be prompted to give your method a name and general description. It will generate boiler plate and comment descriptions (see fig. C) for you.
+
 
 <p align="center">
 <img width="550" src="https://github.com/include-marcy/luau-class-generator/blob/a8b5cf8b0fc959b12d9f705d5256f25118e9c9cb/Assets/LCGSampleClassOutputTutorialImage.png">
