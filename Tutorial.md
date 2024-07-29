@@ -64,8 +64,3 @@ Figure B.
 Figure C.
 </sub></div>
 
-
-
-<div align="center"><sub>
-This extension was made for personal use, and is served under the terms and conditions of the GNU GPL v3.0 (General Public License).
-</sub></div>
