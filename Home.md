@@ -9,7 +9,7 @@ Hello, developers!
 <div align="center">
 Welcome to the luau-class-generator wiki!
 
-⎯ [Tutorial](https://github.com/include-marcy/luau-class-generator/wiki/Tutorial) ・ Learn how to use the luau-class-generator VSCE ⎯
+[Tutorial](https://github.com/include-marcy/luau-class-generator/wiki/Tutorial) ・ Learn how to use the luau-class-generator VSCE
 </div>
 
 <div align="center"><sub>
