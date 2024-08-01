@@ -12,5 +12,5 @@ Some of you may be wondering why developers would be interested in a resource su
 
 Some reasons to use this tool:
 1. Professionalism: The tool generates modern, professional looking and organized code. Simple.
-2. Standards: The tool is automatic, and so it works the same across all developers, working to build a new standard for Luau OOP.
+2. Community Standards: The tool is automatic and format based, so its behavior is the same across all developers, working to build a new communal standard for Luau OOP.
 3. Time: The tool is like an advanced macro for OOP power users, who would say no to that? Time is money.
