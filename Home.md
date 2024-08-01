@@ -10,4 +10,5 @@ Hello, developers!
 Welcome to the luau-class-generator wiki!
 
 [Tutorial](https://github.com/include-marcy/luau-class-generator/wiki/Tutorial) ・ Learn how to use the luau-class-generator VSCE
+[Modification Guide](https://github.com/include-marcy/luau-class-generator/wiki/Modifying-LCG) ・ Learn how to edit the behavior of LCG to suit your needs
 </div>
